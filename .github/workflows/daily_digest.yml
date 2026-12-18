@@ -6,6 +6,9 @@ on:
     - cron: '30 2 * * *'
   workflow_dispatch: # Allows manual trigger from GitHub UI anytime
 
+permissions:
+  contents: read
+
 jobs:
   dispatch:
     runs-on: ubuntu-latest
