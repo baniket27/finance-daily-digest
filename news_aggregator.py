@@ -124,19 +124,19 @@ def get_daily_finance_news():
             {
                 "title": xml_safe("RBI Keeps Repo Rate Dynamic as Domestic Liquidity Stays Resilient"),
                 "summary": xml_safe("Reserve Bank underscores inflation trajectory and foreign institutional flows as credit growth stabilizes across banking corridors."),
-                "takeaway": "Monetary Policy & Yields",
+                "takeaway": xml_safe("Monetary Policy & Yields"),
                 "link": "https://economictimes.indiatimes.com"
             },
             {
                 "title": xml_safe("Corporate Earnings Highlight Capex Expansion Across Infrastructure & Energy"),
                 "summary": xml_safe("Industrial balance sheets maintain low leverage while order books touch multi-year highs despite selective margin headwinds."),
-                "takeaway": "Earnings & Cash Flows",
+                "takeaway": xml_safe("Earnings & Cash Flows"),
                 "link": "https://economictimes.indiatimes.com"
             },
             {
                 "title": xml_safe("Primary Markets Surge as Grey Market Premiums Reflect Institutional Appetite"),
                 "summary": xml_safe("Retail and institutional bidding for upcoming mega-tech and telecom listings demonstrate strong domestic mutual fund liquidity."),
-                "takeaway": "Primary Markets & M&A",
+                "takeaway": xml_safe("Primary Markets & M&A"),
                 "link": "https://economictimes.indiatimes.com"
             }
         ]
@@ -146,19 +146,19 @@ def get_daily_finance_news():
             {
                 "title": xml_safe("Treasury Yields Re-price Ahead of Upcoming Central Bank Benchmark Meeting"),
                 "summary": xml_safe("Global bond markets evaluate sovereign deficit trajectories and labor market indicators to calibrate easing cycle probabilities."),
-                "takeaway": "Monetary Policy & Yields",
+                "takeaway": xml_safe("Monetary Policy & Yields"),
                 "link": "https://finance.google.com"
             },
             {
                 "title": xml_safe("Enterprise Cloud & AI Hardware Capex Crosses Record Capital Allocations"),
                 "summary": xml_safe("Hyperscale tech firms increase data center investments while defending operating margins through software monetization."),
-                "takeaway": "Tech Capex & Semis",
+                "takeaway": xml_safe("Tech Capex & Semis"),
                 "link": "https://finance.google.com"
             },
             {
                 "title": xml_safe("Cross-Border Trade Policies Prompt Manufacturing Diversification Strategies"),
                 "summary": xml_safe("Multinationals accelerate supply chain relocations into Southeast Asia and North America to buffer against tariff adjustments."),
-                "takeaway": "Global Trade & Tariffs",
+                "takeaway": xml_safe("Global Trade & Tariffs"),
                 "link": "https://finance.google.com"
             }
         ]
@@ -168,19 +168,19 @@ def get_daily_finance_news():
             {
                 "title": xml_safe("S&P 500 Consolidates as Breadth Expands Beyond Mega-Cap Tech Equities"),
                 "summary": xml_safe("Small-cap indices and cyclical sectors gain traction as market breadth improves and earnings revisions tilt positively."),
-                "takeaway": "Market Sentiment & Flows",
+                "takeaway": xml_safe("Market Sentiment & Flows"),
                 "link": "https://finance.yahoo.com"
             },
             {
                 "title": xml_safe("Crude Oil & Energy Contracts Fluctuate Around Key Supply Pivot Levels"),
                 "summary": xml_safe("OPEC+ output decisions and strategic petroleum reserve inventory dynamics keep global energy prices in balanced equilibrium."),
-                "takeaway": "Commodity & Inflation",
+                "takeaway": xml_safe("Commodity & Inflation"),
                 "link": "https://finance.yahoo.com"
             },
             {
                 "title": xml_safe("Options Dealers Manage Heavy Gamma Exposure Near Index Strike Clusters"),
                 "summary": xml_safe("Dealer hedging flows dictate intraday volatility ranges as systematic quantitative funds adjust equity beta positioning."),
-                "takeaway": "Market Sentiment & Flows",
+                "takeaway": xml_safe("Market Sentiment & Flows"),
                 "link": "https://finance.yahoo.com"
             }
         ]
